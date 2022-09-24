@@ -72,7 +72,7 @@ Le nombre de critères d'acceptation peut être très variable, et indéfini, il
 
 --------------
 
-## Ajouter des détails aux critères d'acceptation -> les scénarios
+## Ajouter des détails aux critères d'acceptation = les scénarios
 	
 Étant donné que le nombre de critères d'acceptation **ne peut pas être limité**, on peut passer par des scénarios **pour ajouter davantage d'informations pour chaque critère d'acceptation.**
 
