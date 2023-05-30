@@ -60,7 +60,7 @@ On aboutit à la rédaction de ces critères d'acceptation, souvent à l'aide d'
 
 Exemple :
 
-US : en tant que passager, je dois pouvoir avoir surclasser mon siège en première classe.
+US : en tant que passager, je dois pouvoir surclasser mon siège en première classe.
 
 Critères d'acceptation (exemple) :
 
